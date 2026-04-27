@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.o
+*.so
+venv/
+gini
+gini.png

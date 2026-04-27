@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+extern int procesar_gini(int valor);
+
 int main() {
     FILE *f = fopen("gini.txt", "r");
 
@@ -12,7 +14,7 @@ int main() {
     fscanf(f, "%d", &gini);
     fclose(f);
 
-    int resultado = gini + 1;
+    int resultado = procesar_gini(gini);
 
     printf("GINI original: %d\n", gini);
     printf("GINI + 1: %d\n", resultado);
